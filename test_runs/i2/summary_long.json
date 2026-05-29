@@ -1,0 +1,8 @@
+{
+    "model": "long",
+    "count": 1475,
+    "geomean": 1.0684949710118723,
+    "average": 1.1117101030548546,
+    "win_rate": 63.593220338983045,
+    "best_bench": "gcc_src_gen-vect-25_6258"
+}

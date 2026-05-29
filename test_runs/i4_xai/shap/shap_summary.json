@@ -1,0 +1,89 @@
+{
+  "group_importance_pct": {
+    "GNN": 90.89,
+    "Semantic": 4.44,
+    "Static": 4.67
+  },
+  "top_20_features": [
+    {
+      "feature": "gnn_134",
+      "mean_abs_shap": 0.017076
+    },
+    {
+      "feature": "gnn_1",
+      "mean_abs_shap": 0.016435
+    },
+    {
+      "feature": "gnn_37",
+      "mean_abs_shap": 0.014185
+    },
+    {
+      "feature": "gnn_213",
+      "mean_abs_shap": 0.012034
+    },
+    {
+      "feature": "gnn_86",
+      "mean_abs_shap": 0.011956
+    },
+    {
+      "feature": "gnn_184",
+      "mean_abs_shap": 0.011064
+    },
+    {
+      "feature": "static_ret",
+      "mean_abs_shap": 0.010726
+    },
+    {
+      "feature": "gnn_249",
+      "mean_abs_shap": 0.010499
+    },
+    {
+      "feature": "gnn_212",
+      "mean_abs_shap": 0.009431
+    },
+    {
+      "feature": "gnn_161",
+      "mean_abs_shap": 0.008372
+    },
+    {
+      "feature": "gnn_112",
+      "mean_abs_shap": 0.006962
+    },
+    {
+      "feature": "gnn_181",
+      "mean_abs_shap": 0.006844
+    },
+    {
+      "feature": "gnn_221",
+      "mean_abs_shap": 0.006624
+    },
+    {
+      "feature": "gnn_154",
+      "mean_abs_shap": 0.006449
+    },
+    {
+      "feature": "gnn_73",
+      "mean_abs_shap": 0.006179
+    },
+    {
+      "feature": "gnn_116",
+      "mean_abs_shap": 0.005884
+    },
+    {
+      "feature": "gnn_123",
+      "mean_abs_shap": 0.005826
+    },
+    {
+      "feature": "gnn_250",
+      "mean_abs_shap": 0.005821
+    },
+    {
+      "feature": "gnn_8",
+      "mean_abs_shap": 0.005752
+    },
+    {
+      "feature": "gnn_64",
+      "mean_abs_shap": 0.005719
+    }
+  ]
+}

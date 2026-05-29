@@ -1,0 +1,11 @@
+{
+    "total_valid_comparisons": 1446,
+    "geometric_mean_speedup": 0.9757,
+    "average_speedup": 0.9972,
+    "max_speedup": 2.6582,
+    "min_speedup": 0.0036,
+    "win_rate_percent": 49.93,
+    "best_benchmark": "gcc_src_strlen-3_3142",
+    "target_speedup_prompt": 1.2,
+    "timestamp": "2026-01-29 14:32:07"
+}

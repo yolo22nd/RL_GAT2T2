@@ -1,0 +1,8 @@
+{
+    "model": "short",
+    "count": 1473,
+    "geomean": 0.9982171153264405,
+    "average": 1.0207153798323223,
+    "win_rate": 62.93279022403259,
+    "best_bench": "gcc_src_c99-hexfloat-2_3514"
+}

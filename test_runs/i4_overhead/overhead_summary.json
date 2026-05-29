@@ -1,0 +1,16 @@
+{
+    "count": 1468,
+    "speedup_geomean": 0.9819,
+    "speedup_win_rate": 48.57,
+    "practical_win_count": 1,
+    "practical_win_rate": 0.07,
+    "median_overhead_ms": 1833.44,
+    "median_execution_saved_ms": -0.22,
+    "median_net_benefit_ms": -1839.58,
+    "avg_t_xgb_ms": 282.991,
+    "avg_t_model_ms": 1412.049,
+    "avg_t_emit_ir_ms": 216.1,
+    "avg_t_opt_ms": 163.2,
+    "avg_t_compile_ai_ms": 769.6,
+    "avg_t_compile_o3_ms": 902.6
+}

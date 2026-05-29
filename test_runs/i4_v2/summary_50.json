@@ -1,0 +1,12 @@
+{
+    "model": "50",
+    "count": 10,
+    "geomean": 0.9882083906071235,
+    "average": 0.9884360520970548,
+    "win_rate": 30.0,
+    "decode_mode": "greedy",
+    "beam_width": 5,
+    "temperature": 0.8,
+    "num_samples": 3,
+    "avg_candidates_per_bench": 1.1
+}
